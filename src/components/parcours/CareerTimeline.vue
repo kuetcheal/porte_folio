@@ -38,7 +38,7 @@ const timelineItems = ref([
   
    {
     category: "experience",
-    year: "2024 - 2026",
+    year: "2022 - 2024",
     title: "Développeur Full-Stack en Alternance : 2 ans",
     company: "Capgemini",
     location: "Montpellier, France",
@@ -79,13 +79,13 @@ const timelineItems = ref([
   {
     category: "experience",
     year: "2019 - 2021",
-    title: "Développeur Web et Mobile • 1 an 6 mois",
+    title: "Développeur Web et Mobile • 2 an 6 mois",
     company: "AGL Group",
     location: "Yaoundé, Cameroun",
     type: "CDD",
     technologies: [
       "ReactJS",
-      "Flutter",
+      "Spring-boot",
       "Docker",
       "REST",
       "Java EE/Sprint Boot",
@@ -93,7 +93,7 @@ const timelineItems = ref([
       "Intégration",
     ],
     description:
-      "Développement d’interfaces web et mobiles responsives, intégration de maquettes UI, création de composants réutilisables et participation à la connexion entre le frontend et les API backend. Intervention sur des projets orientés React, Flutter, Node.js et REST, avec une attention particulière portée à l’expérience utilisateur, à la performance et à l’intégration applicative.",
+      "Développement d’interfaces web et mobiles responsives, intégration de maquettes UI, création de composants réutilisables et participation à la connexion entre le frontend et les API backend. Intervention sur des projets orientés React, Spring-boot, Node.js et REST, avec une attention particulière portée à l’expérience utilisateur, à la performance et à l’intégration applicative.",
   },
 
   {
